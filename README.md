@@ -2,7 +2,9 @@
 
 App web de organización personal: tareas, recordatorios, calendario y estadísticas. Funciona sin conexión, guarda los datos en el propio dispositivo y se instala en el móvil como PWA.
 
-**Demo:** https://ilyasbra.github.io/diario/
+**Demo:** https://ilyas212121.github.io/diario/
+
+> **In English:** a personal planner web app (tasks, reminders, calendar and stats) built with React 19 and TypeScript. It works offline, installs on your phone as a PWA, stores data on the device, speaks 6 languages (including right-to-left Arabic) and has an optional AI assistant. Tested with Vitest and Playwright.
 
 |               Hoy                |                   Calendario                   |                 Resumen                  |                Modo oscuro                 |
 | :------------------------------: | :--------------------------------------------: | :--------------------------------------: | :----------------------------------------: |
@@ -72,8 +74,8 @@ Abre http://localhost:5173.
 ## Tests
 
 ```bash
-npm test            # 204 tests unitarios y de interfaz (Vitest + Testing Library)
-npm run e2e         # 7 tests end-to-end (Playwright, sobre el build de producción)
+npm test            # 223 tests unitarios y de interfaz (Vitest + Testing Library)
+npm run e2e         # 8 tests end-to-end (Playwright, sobre el build de producción)
 ```
 
 Los primeros cubren la capa de datos (contrato común para Dexie y memoria, migraciones), la lógica pura (recurrencia, selectores, estadísticas, calendario, arrastre, búsqueda, copias de seguridad, idiomas) y los flujos de interfaz. Los e2e comprueban lo que solo se ve en un navegador real: que las tareas sobreviven a una recarga, arrastrar a otro día, deshacer, modo oscuro, detección del idioma (incluido árabe) y uso sin conexión.
@@ -129,3 +131,11 @@ Cada _feature_ agrupa sus tipos, lógica pura, estado y componentes.
 - Subtareas en tareas repetidas y arrastre de apariciones individuales.
 - Cargar solo el idioma activo (hoy los seis van en el mismo paquete) para recortar peso.
 - Primer día de la semana configurable (hoy siempre lunes).
+
+## Autor
+
+**Ilyas Benbraitit Karim**, estudiante de Desarrollo de Aplicaciones Web (2º DAW). Busco empresa para hacer las prácticas.
+
+- GitHub: [@Ilyas212121](https://github.com/Ilyas212121)
+
+Proyecto desarrollado con ayuda de herramientas de inteligencia artificial.
