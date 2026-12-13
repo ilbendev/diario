@@ -2,7 +2,7 @@
 
 App web de organización personal: tareas, recordatorios, calendario y estadísticas. Funciona sin conexión, guarda los datos en el propio dispositivo y se instala en el móvil como PWA.
 
-**Demo:** https://ilyas212121.github.io/diario/
+**Demo:** https://ilbendev.github.io/diario/
 
 > **In English:** a personal planner web app (tasks, reminders, calendar and stats) built with React 19 and TypeScript. It works offline, installs on your phone as a PWA, stores data on the device, speaks 6 languages (including right-to-left Arabic) and has an optional AI assistant. Tested with Vitest and Playwright.
 
@@ -136,6 +136,6 @@ Cada _feature_ agrupa sus tipos, lógica pura, estado y componentes.
 
 **Ilyas Benbraitit Karim**, estudiante de Desarrollo de Aplicaciones Web (2º DAW). Busco empresa para hacer las prácticas.
 
-- GitHub: [@Ilyas212121](https://github.com/Ilyas212121)
+- GitHub: [@ilbendev](https://github.com/ilbendev)
 
 Proyecto desarrollado con ayuda de herramientas de inteligencia artificial.
