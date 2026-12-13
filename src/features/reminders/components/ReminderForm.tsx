@@ -91,6 +91,7 @@ export function ReminderForm({
           required
           // eslint-disable-next-line jsx-a11y/no-autofocus -- first field of a new item in a modal
           autoFocus={autoFocusTitle}
+          data-autofocus={autoFocusTitle || undefined}
           autoComplete="off"
           enterKeyHint="done"
           placeholder={t('reminder.placeholder')}

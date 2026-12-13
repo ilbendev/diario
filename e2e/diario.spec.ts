@@ -23,6 +23,13 @@ test('a task survives reloading the page', async ({ page }) => {
   await expect(page.getByLabel('Llamar al dentista')).toBeVisible()
 })
 
+test('the title is focused when creating a task', async ({ page }) => {
+  await openApp(page)
+  await page.getByRole('button', { name: 'Nueva tarea' }).click()
+
+  await expect(page.getByRole('dialog').getByLabel('Título')).toBeFocused()
+})
+
 test('completing a task can be undone', async ({ page }) => {
   await openApp(page)
   await addTask(page, 'Comprar pan')

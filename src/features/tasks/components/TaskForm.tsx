@@ -102,6 +102,7 @@ export function TaskForm({
           // that should be the title. MDN recommends autofocus for this case.
           // eslint-disable-next-line jsx-a11y/no-autofocus
           autoFocus={autoFocusTitle}
+          data-autofocus={autoFocusTitle || undefined}
           autoComplete="off"
           enterKeyHint="done"
           placeholder={t('form.taskPlaceholder')}
